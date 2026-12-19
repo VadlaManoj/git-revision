@@ -24,6 +24,15 @@ def find_student(name):
             return student
 
     return None
+def calculate_average():
+    if not students:
+        return 0
+
+    total = sum(student["marks"] for student in students)
+    return total / len(students)
+
+
+print("Average:", calculate_average())
 
 
 add_student("Manoj", 85)
