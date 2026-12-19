@@ -33,7 +33,15 @@ def calculate_average():
 
 
 print("Average:", calculate_average())
-
+def calculate_grade(marks):
+    if marks >= 90:
+        return "A"
+    elif marks >= 75:
+        return "B"
+    elif marks >= 60:
+        return "C"
+    else:
+        return "D"
 
 add_student("Manoj", 85)
 add_student("Rahul", 90)
